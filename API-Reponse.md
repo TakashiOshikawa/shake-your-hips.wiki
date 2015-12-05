@@ -1,4 +1,10 @@
-Welcome to the shake-your-hips wiki!
+# API Reponse wiki
+
+## 形式
+* API URL
+* 説明
+* パラメータ
+* レスポンス値
 
 ```Scala
 def add(x: Int): Int => {
