@@ -35,6 +35,44 @@
   }
   ```
 
+<br><br>
+
+## タイムラインを投稿順に指定件数づつ取得するAPI
+* API URL<br>
+  ```
+  http://yaraneba.org/v1/todo/timeline/件数/開始位置
+  ```
+
+* POSTパラメータ<br>
+  ```
+  無し
+  ```
+
+* レスポンス値
+  ```JSON
+  {
+    "todos": {
+      "todoのid": {
+        "todo_id": "Int",
+        "todo_title": "String",
+        "description": "String",
+        "deadline": "String",
+        "progres_status": "Int"
+      },
+      "todoのid": {
+        "todo_id": "Int",
+        "todo_title": "String",
+        "description": "String",
+        "deadline": "String",
+        "progres_status": "Int"
+      },
+      "…": "todoがAPIで指定した件数入る"
+    },
+    "end_point": "Int",
+    "request_status": "Int"
+  }
+  ```
+
 <br><br><br><br><br>
 
 
