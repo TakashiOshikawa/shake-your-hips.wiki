@@ -11,7 +11,7 @@
 ## ユーザがTODOをPOSTする時に使うAPI
 * API URL<br>
   ```
-  http://なんとかdomain/v1/todo/create
+  http://yaraneba.org/v1/todo/create
   ```
 
 * POSTパラメータ<br>
