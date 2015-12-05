@@ -1,7 +1,18 @@
 Welcome to the shake-your-hips wiki!
 
-`def add(x: Int): Int => {
+```Scala
+def add(x: Int): Int => {
    x*x
-}`
+}
+```
 
-https://gist.github.com/TakashiOshikawa/0a11f53dbbcc3187c740
+```JSON
+{
+  "data": 111,
+  "obj": {
+    "aaa": 222,
+    "bbb": 333
+  }
+}
+```
+
