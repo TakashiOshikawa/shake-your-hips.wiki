@@ -1,10 +1,17 @@
+<br>
 # API Reponse wiki
+
+<br>
 
 ## 形式
 * API URL
 * 説明
 * パラメータ
 * レスポンス値
+
+
+***
+
 
 ```Scala
 def add(x: Int): Int => {
@@ -21,4 +28,3 @@ def add(x: Int): Int => {
   }
 }
 ```
-
