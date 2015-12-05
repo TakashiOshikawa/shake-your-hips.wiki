@@ -24,14 +24,14 @@
   ```
 
 * レスポンス値
-  ```
+  ```JSON
   {
-    "todo_id": Int,
-    "todo_title": String,
-    "description": String,
-    "deadline": String,
-    "progres_status": Int,
-    "request_status": Int
+    "todo_id": "Int",
+    "todo_title": "String",
+    "description": "String",
+    "deadline": "String",
+    "progres_status": "Int",
+    "request_status": "Int"
   }
   ```
 
