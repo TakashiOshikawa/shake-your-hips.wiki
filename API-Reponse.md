@@ -1,16 +1,16 @@
-<br>
 # API Reponse wiki
 
-<br>
-
 ## 形式
-* API URL
 * 説明
+* API URL
 * パラメータ
 * レスポンス値
 
 
-***
+### ユーザがTODOをPOSTする時に使うAPI
+API URL
+`http://なんとかdomain/v1/todo`
+
 
 
 ```Scala
