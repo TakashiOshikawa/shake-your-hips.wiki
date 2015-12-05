@@ -20,7 +20,6 @@
   2. user_name: String(投稿したユーザのニックネーム)
   3. description: String(TODOの説明)
   4. deadline: String(TODOの期限)
-  5. progres_status: Int(TODOのステータス 1: 未着手, 2: 進行中, 3: 完了)
   ```
 
 * レスポンス値
@@ -30,7 +29,7 @@
     "todo_title": "String",
     "description": "String",
     "deadline": "String",
-    "progres_status": "Int",
+    "progres_status": "Int(TODOのステータス 1: 未着手, 2: 進行中, 3: 完了)",
     "request_status": "Int"
   }
   ```
