@@ -84,6 +84,7 @@
   }
   ```
 
+<br><br>
 
 ## TODOの進行状況を変更する時に使うAPI(未着手、進行中、完了)
 * API URL<br>
@@ -108,8 +109,6 @@
     "request_status": "Int"
   }
   ```
-
-<br><br>
 
 
 <br><br><br><br><br>
