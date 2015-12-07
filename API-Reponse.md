@@ -3,6 +3,7 @@
 ## 形式
 * 説明
 * API URL
+* HTTP Method
 * POSTパラメータ
 * レスポンス値
 
@@ -12,6 +13,11 @@
 * API URL<br>
   ```
   http://yaraneba.org/v1/todo/create
+  ```
+
+* HTTP Method
+  ```
+  POST
   ```
 
 * POSTパラメータ<br>
@@ -43,6 +49,11 @@
   http://yaraneba.org/v1/todo/timeline/件数/開始位置
   ```
 
+* HTTP Method
+  ```
+  GET
+  ```
+
 * POSTパラメータ<br>
   ```
   無し
@@ -72,6 +83,34 @@
     "request_status": "Int"
   }
   ```
+
+
+## TODOの進行状況を変更する時に使うAPI(未着手、進行中、完了)
+* API URL<br>
+  ```
+  http://yaraneba.org/v1/todo/TODOのID/progress
+  ```
+
+* HTTP Method
+  ```
+  PUT
+  ```
+
+* POSTパラメータ<br>
+  ```
+  1. progress_status: Int (進行状況 1: 未着手, 2: 進行中, 3: 完了)
+  ```
+
+* レスポンス値
+  ```JSON
+  {
+    "todo_id": "Int",
+    "request_status": "Int"
+  }
+  ```
+
+<br><br>
+
 
 <br><br><br><br><br>
 
