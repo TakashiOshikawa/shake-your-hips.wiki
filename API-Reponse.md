@@ -12,7 +12,7 @@
 ## ユーザがTODOをPOSTする時に使うAPI
 * API URL<br>
   ```
-  http://yaraneba.org/v1/todo/create
+  http://yaraneba.org/v1/todos
   ```
 
 * HTTP Method
@@ -46,7 +46,7 @@
 ## タイムラインを投稿順に指定件数づつ取得するAPI
 * API URL<br>
   ```
-  http://yaraneba.org/v1/todo/timeline/件数/開始位置
+  http://yaraneba.org/v1/todos/件数/開始位置
   ```
 
 * HTTP Method
@@ -89,7 +89,7 @@
 ## TODOの進行状況を変更する時に使うAPI(未着手、進行中、完了)
 * API URL<br>
   ```
-  http://yaraneba.org/v1/todo/TODOのID/progress
+  http://yaraneba.org/v1/todos/TODOのID
   ```
 
 * HTTP Method
@@ -100,6 +100,33 @@
 * POSTパラメータ<br>
   ```
   1. progress_status: Int (進行状況 1: 未着手, 2: 進行中, 3: 完了)
+  ```
+
+* レスポンス値
+  ```JSON
+  {
+    "todo_id": "Int",
+    "request_status": "Int"
+  }
+  ```
+
+
+<br><br>
+
+## TODOを削除する時に使うAPI
+* API URL<br>
+  ```
+  http://yaraneba.org/v1/todos/TODOのID
+  ```
+
+* HTTP Method
+  ```
+  DELETE
+  ```
+
+* POSTパラメータ<br>
+  ```
+  無し
   ```
 
 * レスポンス値
