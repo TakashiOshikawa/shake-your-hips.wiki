@@ -113,6 +113,40 @@
 
 <br><br>
 
+
+## TODOの内容(タイトル、説明文、締切)を変更する時に使うAPI
+* API URL<br>
+  ```
+  http://yaraneba.org/v1/todos/TODOのID/contents
+  ```
+
+* HTTP Method
+  ```
+  PUT
+  ```
+
+* POSTパラメータ<br>
+  ```
+  1. todo_title: String
+  2. description: String
+  3. deadline: String
+  ```
+
+* レスポンス値
+  ```JSON
+  {
+    "todo_id": "Int",
+    "todo_title": "String",
+    "description": "String",
+    "deadline": "String",
+    "request_status": "Int"
+  }
+  ```
+
+
+<br><br>
+
+
 ## TODOを削除する時に使うAPI
 * API URL<br>
   ```
