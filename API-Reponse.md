@@ -89,7 +89,7 @@
 ## TODOの進行状況を変更する時に使うAPI(未着手、進行中、完了)
 * API URL<br>
   ```
-  http://yaraneba.org/v1/todos/TODOのID
+  http://yaraneba.org/v1/todos/TODOのID/progress
   ```
 
 * HTTP Method
