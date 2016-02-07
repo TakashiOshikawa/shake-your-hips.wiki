@@ -60,7 +60,7 @@ Scalaコンテナ内で
 ```
 yum install -y mysql
 
-mysql -u root -h yaraneba-mysql -p src/haskell/exe_yaraneba_scheme.sql
+mysql -u root -h yaraneba-mysql -p < src/haskell/exe_yaraneba_scheme.sql
 ```
 
 <br>
